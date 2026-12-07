@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="استودیو دیجیتال نووا؛ طراحی وب‌سایت‌های حرفه‌ای، سریع و خلاقانه برای رشد کسب‌وکار شما.">
+  <meta name="theme-color" content="#0b1020">
+  <title>نووا | استودیو طراحی دیجیتال</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+    :root{--bg:#090e1b;--panel:#111a2d;--panel2:#0e1728;--text:#f4f7ff;--muted:#a3aec5;--line:rgba(255,255,255,.1);--primary:#8b7cff;--cyan:#54d9e8;--radius:22px;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:'Vazirmatn',Tahoma,sans-serif;line-height:1.8}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.container{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .bg-glow{position:absolute;inset:0 0 auto;height:700px;pointer-events:none;overflow:hidden;z-index:-1;background:radial-gradient(ellipse at 75% 15%,rgba(107,91,255,.2),transparent 42%),radial-gradient(ellipse at 15% 35%,rgba(49,205,225,.1),transparent 38%)}
+    header{position:sticky;top:0;z-index:20;background:rgba(9,14,27,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.35rem;letter-spacing:-1px}.brand-mark{width:37px;height:37px;border-radius:12px;background:linear-gradient(135deg,var(--primary),var(--cyan));display:grid;place-items:center;color:#07101e;font-weight:900;box-shadow:0 7px 25px #776aff55}
+    .nav-links{display:flex;align-items:center;gap:30px;color:var(--muted);font-size:.92rem}.nav-links a:hover{color:white}.nav-actions{display:flex;align-items:center;gap:12px}.menu-btn{display:none;background:transparent;color:white;border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:13px;padding:12px 21px;font-weight:700;cursor:pointer;transition:.25s}.btn-primary{background:linear-gradient(120deg,var(--primary),#6c8cff);color:white;box-shadow:0 10px 30px #776aff38}.btn-primary:hover{transform:translateY(-3px);box-shadow:0 15px 35px #776aff55}.btn-ghost{border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.03)}.btn-ghost:hover{background:rgba(255,255,255,.08)}
+    .hero{padding:105px 0 90px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px;min-height:650px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#c5c0ff;background:#8b7cff18;border:1px solid #8b7cff40;border-radius:50px;padding:6px 13px;font-size:.82rem}.dot{width:7px;height:7px;background:var(--cyan);border-radius:50%;box-shadow:0 0 12px var(--cyan)}
+    h1{font-size:clamp(2.5rem,5vw,4.7rem);line-height:1.22;letter-spacing:-2px;margin:22px 0}.gradient{background:linear-gradient(100deg,#a69cff 10%,#5edce9 90%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:1.08rem;max-width:570px;margin:0 0 30px}.hero-buttons{display:flex;gap:13px;flex-wrap:wrap}.hero-meta{display:flex;gap:28px;margin-top:42px;color:var(--muted);font-size:.85rem}.hero-meta strong{display:block;color:white;font-size:1.35rem}
+    .visual{position:relative;min-height:450px;display:grid;place-items:center}.orb{position:absolute;width:330px;height:330px;border-radius:50%;background:linear-gradient(135deg,#8274ff,#36c9d9);filter:blur(1px);opacity:.2}.browser{position:relative;width:min(100%,480px);padding:13px;border:1px solid #ffffff25;border-radius:24px;background:linear-gradient(145deg,#1c2943,#10182a);box-shadow:0 35px 90px #0008;transform:rotate(-3deg)}.browser-top{display:flex;align-items:center;gap:6px;padding:3px 4px 13px;border-bottom:1px solid var(--line)}.browser-top i{width:8px;height:8px;border-radius:50%;background:#ff7979}.browser-top i:nth-child(2){background:#ffc96b}.browser-top i:nth-child(3){background:#5edba3}.browser-url{margin-right:auto;background:#ffffff0b;border-radius:7px;padding:2px 30px;color:#75839d;font-size:.65rem}.mock-site{padding:22px 17px 18px}.mock-nav{display:flex;justify-content:space-between;align-items:center;font-size:.65rem;color:#c5cce0}.mock-logo{font-size:1rem;font-weight:900;color:white}.mock-hero{margin-top:30px;padding:25px 20px;border-radius:16px;background:linear-gradient(120deg,#302c68,#153a54);min-height:190px;position:relative;overflow:hidden}.mock-hero:after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:#76d9ed33;left:-20px;top:30px;filter:blur(4px)}.mock-hero small{color:#8ce4ec}.mock-hero h3{font-size:1.4rem;line-height:1.5;margin:8px 0;max-width:230px}.mock-hero span{display:inline-block;background:#a49aff;border-radius:6px;padding:5px 13px;font-size:.6rem;color:#11152b}.mock-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}.mock-card{height:72px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(145deg,#26324c,#172238)}
+    .float-card{position:absolute;background:#17233a;border:1px solid #ffffff20;border-radius:15px;padding:12px 16px;box-shadow:0 15px 35px #0005;font-size:.75rem}.float-card strong{display:block;font-size:1.1rem}.float-one{top:45px;right:-10px}.float-two{bottom:42px;left:-10px}.float-icon{color:var(--cyan);font-size:1.1rem}
+    section{padding:85px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 45px}.section-head .eyebrow{margin-bottom:13px}.section-head h2{font-size:clamp(1.8rem,3vw,2.7rem);line-height:1.35;margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:27px;border:1px solid var(--line);background:linear-gradient(145deg,#121d32,#0e1728);border-radius:var(--radius);transition:.25s}.service:hover{transform:translateY(-6px);border-color:#8b7cff80}.service-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:#8b7cff20;color:#b8afff;font-size:1.35rem}.service h3{margin:18px 0 8px;font-size:1.15rem}.service p{margin:0;color:var(--muted);font-size:.92rem}
+    .work-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.project{min-height:280px;border-radius:var(--radius);overflow:hidden;position:relative;border:1px solid var(--line);background:linear-gradient(135deg,#26335b,#111b31);padding:25px;display:flex;align-items:flex-end}.project:nth-child(2){background:linear-gradient(135deg,#184e59,#111b31)}.project:nth-child(3){background:linear-gradient(135deg,#52345e,#111b31)}.project:nth-child(4){background:linear-gradient(135deg,#5b4729,#111b31)}.project-content{position:relative;z-index:2}.project small{color:#c3caff}.project h3{font-size:1.35rem;margin:5px 0}.project p{color:#c0c9dc;margin:0;font-size:.85rem}.project-art{position:absolute;inset:20px 20px auto auto;width:55%;height:65%;border-radius:16px;background:linear-gradient(145deg,#ffffff22,#ffffff08);border:1px solid #ffffff25;transform:rotate(5deg);display:grid;place-items:center;font-size:3.5rem;color:#ffffff99}.project:nth-child(2) .project-art{width:48%;height:70%;transform:rotate(-7deg)}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;counter-reset:step}.step{padding:22px 18px;border-top:1px solid #8b7cff80;position:relative}.step:before{counter-increment:step;content:"0" counter(step);color:#a89eff;font-size:1.7rem;font-weight:800}.step h3{margin:8px 0 5px}.step p{margin:0;color:var(--muted);font-size:.88rem}
+    .cta{padding:55px 35px;border-radius:28px;background:radial-gradient(circle at 85% 20%,#8b7cff55,transparent 35%),linear-gradient(120deg,#172746,#17203b);border:1px solid #ffffff1b;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font-size:2rem;margin:0 0 8px}.cta p{color:#bdc8dc;margin:0}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px}.contact-info h3{font-size:1.5rem;margin-top:0}.contact-info p{color:var(--muted)}.contact-line{padding:13px 0;border-bottom:1px solid var(--line);color:#d8def0}.contact-line span{color:var(--muted);display:block;font-size:.8rem}.form{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:25px}.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{margin-bottom:15px}.field label{display:block;font-size:.85rem;margin-bottom:6px;color:#dbe2f4}.field input,.field textarea,.field select{width:100%;background:#0b1425;border:1px solid #ffffff18;border-radius:11px;padding:12px 13px;color:white;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--primary)}.field textarea{min-height:115px;resize:vertical}.form-note{font-size:.78rem;color:var(--muted);margin:10px 0 0}.success{display:none;color:#75e0b0;margin-top:12px;font-size:.9rem}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.socials{display:flex;gap:18px}.socials a:hover{color:white}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:75px;gap:20px}.hero-copy{text-align:center}.hero p{margin-inline:auto}.hero-buttons,.hero-meta{justify-content:center}.visual{min-height:390px}.services{grid-template-columns:repeat(2,1fr)}.work-grid{grid-template-columns:1fr 1fr}.process{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}.nav-links{gap:17px}}
+    @media(max-width:620px){.container{width:min(100% - 28px,var(--max))}.nav{height:68px}.nav-actions>.btn{display:none}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:68px;right:0;left:0;padding:15px 22px 22px;background:#0d1526;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:8px}.nav-links.open{display:flex}.nav-links a{padding:8px}.hero{padding:65px 0 35px;min-height:auto}h1{letter-spacing:-1px}.hero-meta{gap:18px}.hero-meta strong{font-size:1.1rem}.visual{min-height:320px}.browser{width:95%}.float-one{right:-2px;top:10px}.float-two{left:-2px;bottom:5px}.services,.work-grid,.process{grid-template-columns:1fr}.project{min-height:240px}.cta{padding:30px 22px;align-items:flex-start;flex-direction:column}.cta h2{font-size:1.6rem}.field-row{grid-template-columns:1fr}section{padding:65px 0}.section-head{margin-bottom:30px}}
+  </style>
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home"><span class="brand-mark">N</span><span>نووا<span class="gradient">.</span></span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">خانه</a><a href="#services">خدمات</a><a href="#portfolio">نمونه‌کارها</a><a href="#process">مراحل کار</a><a href="#contact">تماس با ما</a>
+      </nav>
+      <div class="nav-actions"><a class="btn btn-primary" href="#contact">شروع همکاری <span>↗</span></a><button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="dot"></span> استودیو خلاقیت و راهکارهای دیجیتال</span>
+        <h1>ایده‌های بزرگت رو<br><span class="gradient">دیجیتالی کن.</span></h1>
+        <p>ما به کسب‌وکارها کمک می‌کنیم با طراحی وب‌سایت‌های حرفه‌ای، تجربه‌ای متفاوت برای مشتریانشان بسازند و در دنیای آنلاین رشد کنند.</p>
+        <div class="hero-buttons"><a class="btn btn-primary" href="#contact">پروژه‌ات رو شروع کن <span>←</span></a><a class="btn btn-ghost" href="#portfolio">دیدن نمونه‌کارها</a></div>
+        <div class="hero-meta"><div><strong>+۴۰</strong>پروژه خلاقانه</div><div><strong>۹۸٪</strong>رضایت مشتریان</div><div><strong>۲۴/۷</strong>پشتیبانی</div></div>
+      </div>
+      <div class="visual" aria-label="پیش‌نمایش طراحی وب‌سایت">
+        <div class="orb"></div>
+        <div class="browser">
+          <div class="browser-top"><i></i><i></i><i></i><span class="browser-url">nova.studio</span></div>
+          <div class="mock-site"><div class="mock-nav"><b class="mock-logo">NOVA.</b><span>خانه　 خدمات　 درباره ما</span><span>☰</span></div>
+            <div class="mock-hero"><small>طراحی برای آینده</small><h3>کسب‌وکارت رو یک قدم جلوتر ببر</h3><span>بیشتر بدانید　 ←</span></div>
+            <div class="mock-cards"><div class="mock-card"></div><div class="mock-card"></div><div class="mock-card"></div></div>
+          </div>
+        </div>
+        <div class="float-card float-one"><span class="float-icon">✦</span> طراحی اختصاصی<strong>۱۰۰٪ خلاقانه</strong></div>
+        <div class="float-card float-two"><span class="float-icon">↗</span> عملکرد وب‌سایت<strong>سریع و بهینه</strong></div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">چه کاری انجام می‌دیم؟</span><h2>همه‌چیز برای یک <span class="gradient">حضور قدرتمند</span></h2><p>از ایده‌پردازی تا اجرا، کنار شما هستیم تا تجربه‌ای ماندگار برای مخاطبانتان خلق کنیم.</p></div>
+        <div class="services">
+          <article class="service"><div class="service-icon">⌘</div><h3>طراحی وب‌سایت</h3><p>طراحی مدرن، واکنش‌گرا و متناسب با هویت برند شما؛ از وب‌سایت شرکتی تا فروشگاه آنلاین.</p></article>
+          <article class="service"><div class="service-icon">◈</div><h3>توسعه و برنامه‌نویسی</h3><p>پیاده‌سازی سریع و اصولی با تمرکز بر امنیت، عملکرد و تجربه کاربری روان.</p></article>
+          <article class="service"><div class="service-icon">✳</div><h3>هویت بصری و برندینگ</h3><p>ساخت تصویری یکپارچه و متمایز برای برندتان؛ از رنگ و تایپوگرافی تا زبان بصری.</p></article>
+          <article class="service"><div class="service-icon">⌁</div><h3>بهینه‌سازی و سئو</h3><p>بهبود ساختار فنی و محتوایی وب‌سایت برای دیده‌شدن بهتر در موتورهای جست‌وجو.</p></article>
+          <article class="service"><div class="service-icon">▧</div><h3>طراحی رابط کاربری</h3><p>ساخت رابط‌هایی ساده و کاربردی که مسیر رسیدن کاربر به هدف را کوتاه‌تر می‌کنند.</p></article>
+          <article class="service"><div class="service-icon">↻</div><h3>پشتیبانی و توسعه</h3><p>همراهی پس از انتشار برای نگهداری، رفع مشکلات و اضافه‌کردن قابلیت‌های جدید.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">چند نمونه از توانایی ما</span><h2>ایده‌ها، در <span class="gradient">قالب تجربه</span></h2><p>این بخش نمونه‌ی نمایشی است؛ پروژه‌های واقعی خودتان را جایگزین کنید.</p></div>
+        <div class="work-grid">
+          <article class="project"><div class="project-art">◫</div><div class="project-content"><small>فروشگاه اینترنتی</small><h3>فروشگاه مینیمال</h3><p>تجربه خرید ساده و سریع</p></div></article>
+          <article class="project"><div class="project-art">✧</div><div class="project-content"><small>وب‌سایت شرکتی</small><h3>آژانس خلاق</h3><p>هویت دیجیتال یکپارچه</p></div></article>
+          <article class="project"><div class="project-art">⌘</div><div class="project-content"><small>محصول دیجیتال</small><h3>داشبورد مدیریتی</h3><p>داده‌ها در یک نگاه</p></div></article>
+          <article class="project"><div class="project-art">◉</div><div class="project-content"><small>معرفی برند</small><h3>استودیو معماری</h3><p>زیبایی در جزئیات</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">مسیر همکاری</span><h2>از اولین گفت‌وگو تا <span class="gradient">شروع موفقیت</span></h2><p>فرآیند شفاف و مرحله‌به‌مرحله، برای اینکه همیشه بدانید پروژه در چه وضعیتی است.</p></div>
+        <div class="process">
+          <article class="step"><h3>شناخت نیازها</h3><p>اهداف، مخاطبان و انتظارات پروژه را دقیق بررسی می‌کنیم.</p></article>
+          <article class="step"><h3>طراحی و برنامه‌ریزی</h3><p>ساختار، مسیر کاربر و ظاهر محصول را مشخص می‌کنیم.</p></article>
+          <article class="step"><h3>توسعه و اجرا</h3><p>طرح تأییدشده را با کیفیت و جزئیات فنی پیاده‌سازی می‌کنیم.</p></article>
+          <article class="step"><h3>تحویل و پشتیبانی</h3><p>پس از بررسی نهایی، پروژه را تحویل می‌دهیم و همراهتان می‌مانیم.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="cta"><div><h2>آماده‌ای ایده‌ات رو اجرا کنیم؟</h2><p>یک گفت‌وگوی کوتاه می‌تونه شروع یک همکاری عالی باشه.</p></div><a class="btn btn-primary" href="#contact">درباره پروژه صحبت کنیم ←</a></div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">با ما در ارتباط باش</span><h2>بیایید چیزی <span class="gradient">متفاوت</span> بسازیم</h2><p>جزئیات پروژه‌ات رو بنویس تا برای قدم بعدی با هم صحبت کنیم.</p></div>
+        <div class="contact-grid">
+          <div class="contact-info"><h3>راه‌های ارتباطی</h3><p>برای مشاوره، دریافت اطلاعات بیشتر یا شروع یک پروژه جدید، از راه‌های زیر با ما در تماس باش.</p><div class="contact-line">hello@nova-studio.ir<span>ایمیل</span></div><div class="contact-line">۰۹۱۲ ۱۲۳ ۴۵۶۷<span>تلفن تماس</span></div><div class="contact-line">شنبه تا پنجشنبه، ۹ تا ۱۸<span>ساعات پاسخ‌گویی</span></div></div>
+          <form class="form" id="contactForm">
+            <div class="field-row"><div class="field"><label for="name">نام شما</label><input id="name" name="name" placeholder="مثلاً نیما" required></div><div class="field"><label for="phone">شماره تماس</label><input id="phone" name="phone" type="tel" placeholder="09xxxxxxxxx" required></div></div>
+            <div class="field"><label for="subject">موضوع پروژه</label><select id="subject" name="subject"><option>طراحی وب‌سایت</option><option>فروشگاه اینترنتی</option><option>برندینگ و طراحی</option><option>سایر موارد</option></select></div>
+            <div class="field"><label for="message">درباره پروژه</label><textarea id="message" name="message" placeholder="کمی درباره ایده و نیازت توضیح بده..."></textarea></div>
+            <button class="btn btn-primary" type="submit">ثبت درخواست <span>←</span></button><p class="form-note">این فرم در نسخه نمایشی فقط پیام تأیید نشان می‌دهد و هنوز به سرور یا ایمیل متصل نیست.</p><p class="success" id="successMsg" role="status">درخواست شما ثبت نمایشی شد. برای دریافت پیام واقعی، فرم باید به بک‌اند متصل شود.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">N</span><span>نووا<span class="gradient">.</span></span></a><span>© ۱۴۰۵ نووا استودیو. تمام حقوق محفوظ است.</span><div class="socials"><a href="#contact">اینستاگرام</a><a href="#contact">تلگرام</a><a href="#contact">لینکدین</a></div></div></footer>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('open')));
+    document.getElementById('contactForm').addEventListener('submit', event => {
+      event.preventDefault();
+      document.getElementById('successMsg').style.display = 'block';
+      event.target.querySelector('button[type="submit"]').textContent = 'درخواست ثبت شد ✓';
+    });
+  </script>
+</body>
+</html>
